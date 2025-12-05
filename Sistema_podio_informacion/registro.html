@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro de Usuario</title>
+  <link rel="stylesheet" href="registro.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Registro de Usuario</h2>
+    <form method="POST" action="procesar_registro.php" class="form-card">
+      <div class="form-group">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required>
+      </div>
+      <div class="form-group">
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" required>
+      </div>
+      <div class="form-group">
+        <label for="clave">Contraseña</label>
+        <input type="password" id="clave" name="clave" required>
+      </div>
+      <div class="form-group">
+        <label for="confirmar">Confirmar contraseña</label>
+        <input type="password" id="confirmar" name="confirmar" required>
+      </div>
+      <button type="submit" class="btn-primary">Registrarse</button>
+    </form>
+
+    <!-- Botones extra -->
+    <div class="form-links">
+      <a href="login.php" class="btn-secondary">¿Ya tienes cuenta? Inicia sesión</a>
+      <a href="index.html" class="btn-secondary">Volver al inicio</a>
+    </div>
+  </div>
+</body>
+</html>
+

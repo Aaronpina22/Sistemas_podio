@@ -1,0 +1,26 @@
+[
+    {
+        "nombre": "Jaiker",
+        "correo": "jaikeralex@gmail.com",
+        "clave": "$2y$10$.9m0UANL\/j6YIKIqv5uvy.ArCE9nXKRIXKDa8oqJ1dIKcHBDd8\/p6",
+        "rol": "admin"
+    },
+    {
+        "nombre": "Jaiker",
+        "correo": "jaikeralex@gmail.com",
+        "clave": "$2y$10$shA\/xXLAyWFD3JBr3W7MB.7wGo16xGOFATfILgNht\/5lRl8sDbLfC",
+        "rol": "usuario"
+    },
+    {
+        "nombre": "jaiker",
+        "correo": "jaikeralex@gmail.com",
+        "clave": "$2y$10$jw68aIgIrjI5S07EaDs34OJB\/u\/Ol\/xScnohPCWsRbySBCXNA3tKC",
+        "rol": "usuario"
+    },
+    {
+        "nombre": "Aaron ",
+        "correo": "aaron21@gmail.com",
+        "clave": "$2y$10$hCNRysBvm7A2Os7Dqlt4HeBSPsoJCITWFVLcg9Lr\/6JLSISPnweca",
+        "rol": "usuario"
+    }
+]

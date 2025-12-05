@@ -1,0 +1,306 @@
+/* Admin Panel Styles - Using Global Variables */
+@import 'variables.css';
+
+/* Bootstrap Overrides for Pastel Theme */
+.bg-light {
+    background-color: var(--bg-body) !important;
+}
+
+.bg-white {
+    background-color: var(--bg-card) !important;
+}
+
+.table-warning {
+    background-color: var(--primary-light) !important;
+    color: var(--text-main) !important;
+}
+
+/* Fade in animation */
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Header Overrides */
+.main-header {
+    background: var(--bg-header);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 2rem;
+    padding: 10px 20px;
+    border-bottom: 3px solid var(--border-accent);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    transition: background-color 0.3s ease;
+}
+
+.header-flex {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-flex h1 {
+    font-size: 1.5rem;
+    color: var(--text-header);
+    margin: 0;
+    font-weight: 700;
+}
+
+.logo-header {
+    height: 50px;
+    width: auto;
+}
+
+.botones-header {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.boton-secundario {
+    background-color: var(--primary-color);
+    color: #333;
+    /* Always dark text on yellow button */
+    border: 1px solid var(--border-accent);
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+}
+
+.boton-secundario:hover {
+    background-color: var(--primary-dark);
+    color: #333;
+    text-decoration: none;
+    border-color: var(--primary-dark);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Card Styling */
+.card {
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--border-accent);
+    border-radius: 10px;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+    background-color: var(--bg-card);
+    color: var(--text-main);
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.card-header {
+    background-color: var(--bg-card);
+    color: var(--text-header);
+    font-weight: bold;
+    border-top-left-radius: 8px !important;
+    border-top-right-radius: 8px !important;
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem;
+}
+
+/* Border variants */
+.border-left-primary {
+    border-left: 0.25rem solid var(--primary-color) !important;
+}
+
+.border-left-success {
+    border-left: 0.25rem solid var(--success-color) !important;
+}
+
+.border-left-info {
+    border-left: 0.25rem solid var(--info-color) !important;
+}
+
+.border-left-warning {
+    border-left: 0.25rem solid var(--warning-color) !important;
+}
+
+/* Text variants */
+.text-primary {
+    color: var(--primary-dark) !important;
+}
+
+.text-success {
+    color: var(--success-color) !important;
+}
+
+.text-info {
+    color: var(--info-color) !important;
+}
+
+.text-warning {
+    color: var(--warning-color) !important;
+}
+
+/* Button Styling */
+.btn {
+    border-radius: 8px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background: linear-gradient(to right, var(--primary-color), var(--primary-dark));
+    border-color: var(--border-accent);
+    color: #333;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(to right, var(--primary-dark), var(--primary-color));
+    border-color: var(--primary-dark);
+    color: #333;
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+    color: #fff;
+}
+
+.btn-outline-secondary {
+    border-color: var(--border-color);
+    color: var(--text-secondary);
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-dark);
+    color: #333;
+}
+
+/* Table Styling */
+.table {
+    width: 100%;
+    margin-bottom: 0;
+    color: var(--text-main);
+}
+
+.table thead th {
+    background-color: var(--bg-body);
+    color: var(--text-secondary);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid var(--border-accent);
+}
+
+.table tbody td {
+    vertical-align: middle;
+    padding: 1rem 0.75rem;
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-main);
+}
+
+/* Badge styling */
+.badge {
+    padding: 0.5em 0.8em;
+    border-radius: 2rem;
+    font-weight: 600;
+}
+
+.bg-primary {
+    background-color: var(--primary-color) !important;
+    color: #333 !important;
+}
+
+.bg-secondary {
+    background-color: var(--text-secondary) !important;
+    color: #fff !important;
+}
+
+/* Dashboard specific */
+.icon-circle {
+    transition: transform 0.3s;
+}
+
+.card-dashboard:hover .icon-circle {
+    transform: scale(1.1);
+}
+
+/* Alert overrides */
+.alert-warning {
+    background-color: rgba(253, 216, 53, 0.2);
+    border-color: var(--border-accent);
+    color: var(--text-main);
+}
+
+/* Form Elements */
+.form-control,
+.form-select {
+    background-color: var(--bg-input);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: var(--bg-input);
+    color: var(--text-main);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(253, 216, 53, 0.25);
+}
+
+/* Fix for select dropdowns */
+select option {
+    background-color: var(--bg-card) !important;
+    color: var(--text-main) !important;
+}
+
+select option:checked {
+    background-color: var(--primary-color) !important;
+    color: #333 !important;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    background: none;
+    border: 2px solid var(--border-accent);
+    color: var(--text-main);
+    padding: 5px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin-right: 10px;
+}
+
+.theme-toggle:hover {
+    background-color: var(--border-accent);
+    color: #333;
+}

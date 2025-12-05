@@ -1,0 +1,1004 @@
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  scroll-behavior: smooth;
+  background: linear-gradient(to bottom right, #f0f4f8, #dbe9ff);
+  color: #333;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: #003366;
+  padding: 10px;
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+  background: #0055aa;
+  border-radius: 5px;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero img {
+  width: 120px;
+  margin: 20px 0;
+}
+
+.cta a {
+  margin: 10px;
+  padding: 10px 20px;
+  background: #0055aa;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.login {
+  margin-top: 40px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.login form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login input {
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.login button {
+  background: #0055aa;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+section {
+  padding: 60px 20px;
+}
+
+#esquema img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.grid .card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: auto;
+}
+
+form input,
+form textarea {
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 1em;
+}
+
+form button {
+  background: #0055aa;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.cta .login-btn {
+  margin: 10px;
+  padding: 10px 20px;
+  background: #0077cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+
+.cta .login-btn:hover {
+  background: #0055aa;
+}
+
+
+.timeline-horizontal {
+  padding: 60px 20px;
+  background: #f0f4f8;
+  text-align: center;
+}
+
+.timeline-horizontal h2 {
+  font-size: 2em;
+  color: #003366;
+  margin-bottom: 40px;
+}
+
+.timeline-flow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.step {
+  background: white;
+  border: 2px solid #0055aa;
+  border-radius: 10px;
+  padding: 20px;
+  width: 200px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+}
+
+.circle {
+  background: #0055aa;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2em;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.arrow {
+  font-size: 2em;
+  color: #0055aa;
+}
+
+.step h3 {
+  margin: 0 0 10px;
+  color: #003366;
+}
+
+.step p {
+  font-size: 0.95em;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .timeline-flow {
+    flex-direction: column;
+  }
+
+  .arrow {
+    transform: rotate(90deg);
+  }
+}
+
+/* Header con logo institucional */
+header {
+  position: sticky;
+  top: 0;
+  background: #003366;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  font-weight: bold;
+}
+
+.nav-links li a.active,
+.nav-links li a:hover {
+  background: #0055aa;
+  border-radius: 5px;
+}
+
+/* Línea de tiempo horizontal */
+.timeline-horizontal {
+  padding: 60px 20px;
+  background: #f0f4f8;
+  text-align: center;
+}
+
+.timeline-horizontal h2 {
+  font-size: 2em;
+  color: #003366;
+  margin-bottom: 40px;
+}
+
+.timeline-flow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.step {
+  background: white;
+  border: 2px solid #0055aa;
+  border-radius: 10px;
+  padding: 20px;
+  width: 200px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+}
+
+.circle {
+  background: #0055aa;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2em;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.arrow {
+  font-size: 2em;
+  color: #0055aa;
+}
+
+.step h3 {
+  margin: 0 0 10px;
+  color: #003366;
+}
+
+.step p {
+  font-size: 0.95em;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .timeline-flow {
+    flex-direction: column;
+  }
+
+  .arrow {
+    transform: rotate(90deg);
+  }
+}
+
+.login-page {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.login-page h1 {
+  text-align: center;
+  color: #003366;
+}
+
+.login-page form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-page input {
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 1em;
+}
+
+.login-page button {
+  background: #0055aa;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Sección empresa centrada */
+#empresa {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+#empresa h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+#empresa p {
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Formulario tipo card */
+.contact-form {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-logo {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.form-header h3 {
+  font-size: 1.4rem;
+  color: #0066cc;
+  margin: 0;
+}
+
+/* Inputs */
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  background: #f9f9f9;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #0066cc;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(0, 102, 204, 0.2);
+  outline: none;
+}
+
+/* Botón */
+.btn-submit {
+  background: linear-gradient(135deg, #0066cc, #0099ff);
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  width: 100%;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 102, 204, 0.3);
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+header {
+  position: relative;
+  /*  necesario para que el login se posicione dentro */
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header nav ul li {
+  margin: 0 10px;
+}
+
+/* Solo afecta al login */
+header nav ul li.login-link {
+  position: absolute;
+  right: 10px;
+  /*  lo manda a la derecha */
+  top: 10px;
+  /*  ajusta la altura */
+}
+
+.empresa-info {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.empresa-info .card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  flex: 1;
+  text-align: center;
+}
+
+.foto-grupal {
+  display: block;
+  margin: 30px auto;
+  /* centra la foto */
+  max-width: 90%;
+  /* ocupa casi todo el ancho */
+  height: auto;
+  /* mantiene proporción */
+  border-radius: 12px;
+  /* esquinas redondeadas */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  /* sombra elegante */
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* centra todo el bloque */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+.nav-center {
+  display: flex;
+  gap: 20px;
+}
+
+.login-link {
+  margin-right: auto;
+  /* empuja el login/logout a la izquierda */
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+  /* mismo color para todos */
+}
+
+.bienvenida {
+  background: #f0f8ff;
+  padding: 10px 20px;
+  margin: 15px auto;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 18px;
+  color: #0066cc;
+  font-weight: bold;
+}
+
+.hero-img {
+  display: block;
+  margin-left: 10px;
+  height: 60px;
+  background: #fff;
+  border-radius: 4px;
+  padding: 4px;
+}
+
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Restored Styles */
+
+/* Burbuja flotante */
+.chat-bubble {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #004080;
+  /* azul institucional */
+  color: #fff;
+  font-size: 1.5em;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.chat-panel {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  background: #fff;
+  border: 2px solid #004080;
+  padding: 20px;
+  width: 320px;
+  display: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  border-radius: 12px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.chat-panel h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #004080;
+  font-size: 1.2em;
+  text-align: center;
+}
+
+.chat-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chat-panel form input,
+.chat-panel form textarea {
+  width: 100%;
+  padding: 12px;
+  /* más espacio interno */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  resize: vertical;
+  /* permite ajustar altura si se desea */
+  box-sizing: border-box;
+  /* evita que se desborde del contenedor */
+  margin-bottom: 10px;
+  /* espacio debajo del textarea */
+}
+
+
+.chat-panel form input:focus,
+.chat-panel form textarea:focus {
+  border-color: #004080;
+  outline: none;
+}
+
+.chat-panel form button {
+  background: linear-gradient(135deg, #004080, #003366);
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.chat-panel form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 64, 128, 0.4);
+}
+
+/* Footer */
+.main-footer {
+  background: #00264d;
+  /* azul oscuro institucional */
+  color: #f0f0f0;
+  /* texto claro */
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 40px;
+  font-size: 0.95em;
+  line-height: 1.6;
+  border-top: 4px solid #004080;
+  /* línea superior azul */
+}
+
+.main-footer p {
+  margin: 5px 0;
+}
+
+.main-footer a {
+  color: #f0f0f0;
+  text-decoration: none;
+}
+
+.main-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Botones de edición para administradores */
+.edit-btn {
+  background: #ffc107;
+  /* Amarillo para resaltar pero no ser agresivo */
+  color: #333;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  vertical-align: middle;
+}
+
+.edit-btn:hover {
+  background: #ffca2c;
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.edit-btn:active {
+  transform: scale(0.95);
+}
+
+/* Modal de Edición */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal-content h3 {
+  margin: 0;
+  color: #003366;
+  text-align: center;
+}
+
+.modal-content textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.modal-content textarea:focus {
+  border-color: #0055aa;
+  outline: none;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.modal-buttons .btn-primary {
+  background: #0055aa;
+  color: white;
+}
+
+.modal-buttons .btn-primary:hover {
+  background: #004488;
+}
+
+.modal-buttons .btn-secondary {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.modal-buttons .btn-secondary:hover {
+  background: #d0d0d0;
+}
+
+/* Header Restructuring Styles */
+.main-header {
+  background: #004080;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  position: relative;
+  z-index: 1000;
+  min-height: 70px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 50px;
+  width: auto;
+  background: #fff;
+  padding: 5px 15px;
+  border-radius: 5px;
+}
+
+/* Navegación Desktop (Horizontal) */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  position: static;
+  width: auto;
+  flex-direction: row;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  transition: background 0.3s;
+  display: inline-block;
+}
+
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+}
+
+.menu-toggle {
+  display: none;
+  /* Oculto en desktop */
+  font-size: 1.8em;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Estilos Responsivos para Móvil */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    /* Visible en móvil */
+  }
+
+  .nav-links {
+    display: none;
+    /* Oculto por defecto */
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #003366;
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 999;
+  }
+
+  .nav-links.active {
+    display: flex;
+    /* Clase para mostrar menú */
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* Asegurar visualización en Desktop si se redimensiona */
+@media (min-width: 769px) {
+  .nav-links {
+    display: flex !important;
+    position: static;
+    flex-direction: row;
+    background: transparent;
+    width: auto;
+    padding: 0;
+    border: none;
+  }
+}
+
+/* User Welcome Styles */
+.user-welcome {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+
+.welcome-text {
+  color: #fff;
+  font-size: 0.9em;
+}
+
+.role-badge {
+  font-size: 0.75em;
+  padding: 2px 8px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.role-admin {
+  background: #ffc107;
+  /* Amarillo */
+  color: #333;
+}
+
+.role-user {
+  background: #28a745;
+  /* Verde */
+  color: #fff;
+}
+
+.btn-logout,
+.btn-login {
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-logout {
+  background: #dc3545;
+  /* Rojo */
+  color: white !important;
+}
+
+.btn-logout:hover {
+  background: #c82333;
+}
+
+.btn-login {
+  background: #007bff;
+  /* Azul */
+  color: white !important;
+}
+
+.btn-login:hover {
+  background: #0056b3;
+}
+
+@media (max-width: 768px) {
+  .user-welcome {
+    flex-direction: column;
+    background: transparent;
+    margin: 10px 0;
+  }
+
+  .welcome-text {
+    margin-bottom: 5px;
+  }
+}

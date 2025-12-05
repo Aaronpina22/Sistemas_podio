@@ -1,0 +1,30 @@
+{
+    "inicio": {
+        "titulo": "Sistema Institucional de Registro de Visitantes",
+        "descripcion": "Automatización del control de acceso en la Torre de la Gobernación del Estado Lara."
+    },
+    "uso_sistema": {
+        "titulo": "¿Cómo usar el sistema?",
+        "paso1_titulo": "Registro",
+        "paso1_desc": "El recepcionista ingresa los datos del visitante.",
+        "paso2_titulo": "Validación",
+        "paso2_desc": "El sistema verifica si el visitante está bloqueado.",
+        "paso3_titulo": "Acceso o Bloqueo",
+        "paso3_desc": "Se permite o niega la entrada.",
+        "paso4_titulo": "Auditoría",
+        "paso4_desc": "Los administradores auditan los registros."
+    },
+    "empresa": {
+        "titulo": "Sobre la Oficina de Atención al Ciudadano",
+        "descripcion": "La Oficina de Atención al Ciudadano de la Gobernación del Estado Lara brinda atención directa y transparente al pueblo larense.",
+        "mision_titulo": "Misión",
+        "mision_desc": "Fomentar la participación popular y el control social sobre la gestión pública.",
+        "vision_titulo": "Visión",
+        "vision_desc": "Ser el canal más eficaz y transparente para la participación ciudadana."
+    },
+    "footer": {
+        "direccion": "📍 Carrera 19, Calle 23, Edificio ppal Gobernación del Estado Lara, Barquisimeto",
+        "contacto": "📲@holamundo",
+        "copyright": "© 2025 Jaiker Figueredo"
+    }
+}

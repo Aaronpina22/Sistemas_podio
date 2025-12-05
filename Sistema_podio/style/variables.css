@@ -1,0 +1,39 @@
+:root {
+    /* Corporate Palette - Pastel Yellow/Soft Gold */
+    --primary-color: #FFF176;
+    /* Pastel Yellow - Main Brand Color */
+    --primary-dark: #FBC02D;
+    /* Darker yellow for text/borders/hover */
+    --primary-light: #FFF9C4;
+    /* Light yellow for secondary backgrounds */
+    --accent-color: #FDD835;
+    /* Original yellow for small accents */
+
+    /* System Colors */
+    --bg-body: #fdfdf5;
+    /* Very subtle warm white/yellow tint */
+    --bg-card: #FFFDE7;
+    /* Very light pastel yellow for cards (restored) */
+    --bg-header: #FFF176;
+    /* Pastel Yellow for Header (restored) */
+    --bg-input: #ffffff;
+    /* Keep inputs white for readability */
+
+    --text-main: #333333;
+    --text-secondary: #555555;
+    --text-header: #2c3e50;
+    --text-inverse: #333333;
+
+    --border-color: #F0F0F0;
+    --border-accent: #FBC02D;
+    /* Stronger border to define the soft shapes */
+
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+    --success-color: #1cc88a;
+    --info-color: #36b9cc;
+    --warning-color: #f6c23e;
+    --danger-color: #dc3545;
+}

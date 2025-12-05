@@ -1,0 +1,85 @@
+@import 'variables.css';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, var(--bg-body), #e0e0e0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: var(--text-main);
+}
+
+.login-container {
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-accent);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  padding: 40px 30px;
+  width: 420px;
+  text-align: center;
+}
+
+header h1 {
+  color: var(--text-header);
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.login-form input {
+  width: 93%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: var(--bg-input);
+  color: var(--text-main);
+}
+
+.login-form input::placeholder {
+  color: #999;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary-color);
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #333;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: var(--primary-dark);
+}
+
+footer {
+  margin-top: -90px;
+}
+
+.logo {
+  width: 280px;
+  margin-bottom: -80px;
+}
+
+.pie {
+  font-size: 14px;
+  color: var(--text-secondary);
+}

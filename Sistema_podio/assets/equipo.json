@@ -1,0 +1,17 @@
+[
+  {
+    "nombre": "Jaiker Figueredo",
+    "rol": "Desarrollador Backend",
+    "bio": "Especialista en lógica de negocio, validaciones y estructura de base de datos."
+  },
+  {
+    "nombre": "Aarón Piña",
+    "rol": "Diseñador Frontend",
+    "bio": "Encargado de la interfaz visual, experiencia de usuario y diseño responsivo."
+  },
+  {
+    "nombre": "Williangel Mora",
+    "rol": "Diseñador de Sistemas",
+    "bio": "Integrador de datos institucionales, seguridad, roles y experiencia administrativa."
+  }
+]
